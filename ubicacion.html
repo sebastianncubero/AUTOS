@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-t="p133">Ubicación | Autos MYC</title>
+    <meta name="description" content="Encuentra Autos MYC en el mapa y obtén la ruta desde tu ubicación actual." data-ta="content:p134">
+    <meta name="theme-color" content="#0a0b0e">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ubicación | Autos MYC">
+    <meta property="og:description" content="Encuentra Autos MYC en el mapa y obtén la ruta desde tu ubicación actual.">
+    <meta property="og:image" content="assets/img/hero-toyota-hilux.webp">
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,600;1,700;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- BARRA SUPERIOR -->
+    <div class="top-bar">
+        <div class="container">
+            <span class="tb-contacts">
+                <i class="fas fa-phone"></i><a href="tel:+50689933921">+506 8993 3921</a> <small>Camilo</small> &nbsp;·&nbsp; <a href="tel:+50688766487">+506 8876 6487</a> <small>Marilyn</small>
+            </span>
+            <span class="tb-right">
+                <a href="mailto:myc.autos04@gmail.com"><i class="fas fa-envelope"></i>myc.autos04@gmail.com</a>
+                <span class="lang-switch" role="group" aria-label="Idioma / Language">
+                    <button type="button" data-lang="es" class="active" aria-pressed="true">Español</button>
+                    <button type="button" data-lang="en" aria-pressed="false">English</button>
+                </span>
+            </span>
+        </div>
+    </div>
+
+    <!-- NAVBAR (igual en todas las páginas) -->
+    <nav class="navbar navbar-expand-xl navbar-dark navbar-myc sticky-top" aria-label="Navegación principal" data-ta="aria-label:p23">
+        <div class="container">
+            <a class="navbar-brand" href="index.html" aria-label="Autos MYC">
+                <img src="assets/img/logo-nav.svg" alt="AUTOS MYC" class="brand-logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mostrar menú" data-ta="aria-label:p24">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><span data-t="p25">Inicio</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="historia.html"><span data-t="p26">Historia</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="inventario.html"><span data-t="p27">Inventario</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeria.html"><span data-t="p28">Galería</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="multimedia.html"><span data-t="p29">Multimedia</span></a></li>
+                    <li class="nav-item"><a class="nav-link active" href="ubicacion.html" aria-current="page"><span data-t="p30">Ubicación</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="acerca.html"><span data-t="p31">Acerca</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="autor.html"><span data-t="p32">Autor</span></a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html"><span data-t="p33">Contacto</span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero" style="--ph-img:url('../img/toyota-rav4-1.jpeg')">
+        <span class="slash"></span><span class="slash s2"></span>
+        <div class="container">
+            <div class="crumb"><a href="index.html"><span data-t="p25">Inicio</span></a> / <b><span data-t="p30">Ubicación</span></b></div>
+            <h1><span data-t="p135">Visítanos</span></h1>
+            <p><span data-t="p136">Mira dónde estamos y obtén la ruta desde donde te encuentras.</span></p>
+        </div>
+    </header>
+
+    <section class="section-pad">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-8 reveal">
+                    <div class="map-container">
+                        <iframe title="Autos MYC - Google Maps" src="https://maps.google.com/maps?q=10.103753376695101,-84.36070846229846&t=&z=16&ie=UTF8&iwloc=&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <div class="col-lg-4 reveal d1">
+                    <div class="contact-box h-100">
+                        <h3><span data-t="p64">Cómo llegar</span></h3><hr>
+                        <p class="text-muted"><span data-t="p137">Usamos la ubicación de tu dispositivo para trazar la ruta desde donde estás ahora hasta Autos MYC y abrirla en Google Maps.</span></p>
+                        <button class="btn btn-danger btn-lg w-100" id="btnComoLlegar" onclick="comoLlegar()"><i class="fas fa-location-arrow"></i>&nbsp; <span data-t="p64">Cómo llegar</span></button>
+                        <p class="geo-status mt-3" id="geoStatus" role="status" aria-live="polite"></p>
+                        <a class="btn btn-ghost w-100" target="_blank" rel="noopener" href="https://www.google.com/maps?q=10.103753376695101,-84.36070846229846"><i class="fa-solid fa-map-location-dot"></i>&nbsp; <span data-t="p138">Abrir en Google Maps</span></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-3 mt-3 contact-cards">
+                <div class="col-md-4 reveal"><div class="person"><span class="ico"><i class="fas fa-map-marker-alt"></i></span><div><b><span data-t="p30">Ubicación</span></b><span class="text-muted">Costa Rica<br>10.1038, -84.3607</span></div></div></div>
+                <div class="col-md-4 reveal d1"><div class="person"><span class="ico"><i class="fas fa-phone"></i></span><div><b><span data-t="p139">Teléfonos</span></b><a href="tel:+50689933921">+506 8993 3921</a> · Camilo<br><a href="tel:+50688766487">+506 8876 6487</a> · Marilyn</div></div></div>
+                <div class="col-md-4 reveal d2"><div class="person"><span class="ico"><i class="fas fa-envelope"></i></span><div><b><span data-t="p140">Correo</span></b><a href="mailto:myc.autos04@gmail.com">myc.autos04@gmail.com</a></div></div></div>
+            </div>
+            <div class="container"><nav class="pager" aria-label="Paginación"><a class="prev" href="multimedia.html"><i class="fa-solid fa-arrow-left-long"></i><span><small><span data-t="p34">Anterior</span></small><span data-t="p29">Multimedia</span></span></a><a class="next" href="acerca.html"><span><small><span data-t="p35">Siguiente</span></small><span data-t="p31">Acerca</span></span><i class="fa-solid fa-arrow-right-long"></i></a></nav></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-lg-4">
+                    <!-- Espacio del logo: para cambiarlo basta reemplazar assets/img/logo.svg (mismo nombre de archivo) -->
+                    <img src="assets/img/logo.svg" alt="AUTOS MYC" class="foot-logo">
+                    <p><span data-t="p61">Venta y consignación de vehículos en Costa Rica.</span><br><strong class="text-white">Driving trust. Delivering quality.</strong></p>
+                    <div class="soc">
+                        <a href="https://www.facebook.com/camilo.arayaalpizar" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/50689933921" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" title="Instagram - próximamente" data-ta="title:p62" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <h5><span data-t="p63">Enlaces rápidos</span></h5>
+                    <ul>
+                        <li><a href="index.html"><span data-t="p25">Inicio</span></a></li>
+                        <li><a href="historia.html"><span data-t="p26">Historia</span></a></li>
+                        <li><a href="inventario.html"><span data-t="p27">Inventario</span></a></li>
+                        <li><a href="galeria.html"><span data-t="p28">Galería</span></a></li>
+                        <li><a href="multimedia.html"><span data-t="p29">Multimedia</span></a></li>
+                        <li><a href="ubicacion.html"><span data-t="p30">Ubicación</span></a></li>
+                        <li><a href="acerca.html"><span data-t="p31">Acerca</span></a></li>
+                        <li><a href="autor.html"><span data-t="p32">Autor</span></a></li>
+                        <li><a href="contacto.html"><span data-t="p33">Contacto</span></a></li>
+                    </ul>
+                </div>
+                <div class="col-sm-6 col-lg-5">
+                    <h5><span data-t="p33">Contacto</span></h5>
+                    <ul class="fi">
+                        <li><i class="fas fa-phone"></i><a href="tel:+50689933921">+506 8993 3921</a> · Camilo Araya Alpizar</li>
+                        <li><i class="fas fa-phone"></i><a href="tel:+50688766487">+506 8876 6487</a> · Marilyn Cubero González</li>
+                        <li><i class="fas fa-envelope"></i><a href="mailto:myc.autos04@gmail.com">myc.autos04@gmail.com</a></li>
+                        <li><i class="fab fa-facebook"></i><a href="https://www.facebook.com/camilo.arayaalpizar" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><i class="fab fa-whatsapp"></i><a href="https://wa.me/50689933921" target="_blank" rel="noopener">WhatsApp</a></li>
+                        <li><i class="fas fa-location-dot"></i><a href="ubicacion.html"><span data-t="p64">Cómo llegar</span></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; <span class="js-year">2026</span> Autos MYC. <span data-t="p65">Todos los derechos reservados.</span></span>
+                <span><span data-t="p66">Sitio web desarrollado por</span> Sebastián Cubero Morales </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/50689933921" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/idiomas.js"></script>
+    <script src="assets/js/main.js"></script>
+    <!-- GEOLOCALIZACIÓN + RUTA EN GOOGLE MAPS -->
+    <script>
+        function comoLlegar() {
+            const estado = document.getElementById("geoStatus");
+            const btn = document.getElementById("btnComoLlegar");
+            estado.className = "geo-status mt-3";
+
+            if (!navigator.geolocation) {
+                estado.classList.add("err");
+                estado.textContent = MYC.t("js.geo_na");
+                return;
+            }
+
+            estado.textContent = MYC.t("js.geo_wait");
+            btn.disabled = true;
+
+            navigator.geolocation.getCurrentPosition(
+                function (posicion) {
+                    const latUsuario = posicion.coords.latitude;
+                    const lonUsuario = posicion.coords.longitude;
+                    const latDestino = 10.103753376695101;
+                    const lonDestino = -84.36070846229846;
+
+                    const url = `https://www.google.com/maps/dir/?api=1&origin=${latUsuario},${lonUsuario}&destination=${latDestino},${lonDestino}&travelmode=driving`;
+
+                    estado.textContent = MYC.t("js.geo_ok");
+                    btn.disabled = false;
+                    window.open(url, "_blank");
+                },
+                function (error) {
+                    btn.disabled = false;
+                    estado.classList.add("err");
+                    estado.textContent = error.code === 1 ? MYC.t("js.geo_den") : MYC.t("js.geo_fail");
+                },
+                { enableHighAccuracy: true, timeout: 12000, maximumAge: 0 }
+            );
+        }
+    </script>
+</body>
+</html>

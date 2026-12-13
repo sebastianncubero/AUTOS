@@ -1,0 +1,338 @@
+[
+    {
+        "id": 1,
+        "marca": "Toyota",
+        "modelo": "Corolla",
+        "anio": 2015,
+        "precio": "₡6,500,000",
+        "transmision": "Automática",
+        "combustible": "Gasolina",
+        "tipo": "Sedán",
+        "color": "Blanco",
+        "imagen": "assets/img/corolla1.jpeg",
+        "imagenes": [
+            "assets/img/corolla1.jpeg",
+            "assets/img/corolla2.jpeg"
+        ],
+        "destacado": true
+    },
+    {
+        "id": 2,
+        "marca": "Toyota",
+        "modelo": "Hilux",
+        "anio": 2020,
+        "precio": "₡18,900,000",
+        "transmision": "Manual",
+        "combustible": "Diesel",
+        "tipo": "Pickup",
+        "color": "Blanco",
+        "imagen": "assets/img/hilux1.jpeg",
+        "imagenes": [
+            "assets/img/hilux1.jpeg",
+            "assets/img/hilux2.jpeg"
+        ],
+        "destacado": true
+    },
+    {
+        "id": 3,
+        "marca": "Kia",
+        "modelo": "Picanto",
+        "anio": 2018,
+        "precio": "₡5,900,000",
+        "transmision": "Automática",
+        "combustible": "Gasolina",
+        "tipo": "Hatchback",
+        "color": "Azul",
+        "imagen": "assets/img/picanto1.jpeg",
+        "imagenes": [
+            "assets/img/picanto1.jpeg",
+            "assets/img/picanto2.jpeg"
+        ],
+        "destacado": true
+    },
+    {
+        "id": 4,
+        "marca": "Toyota",
+        "modelo": "Tundra",
+        "anio": 2005,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "Pickup",
+        "color": "Negro",
+        "imagen": "assets/img/toyota-tundra-1.jpeg",
+        "imagenes": [
+            "assets/img/toyota-tundra-1.jpeg",
+            "assets/img/toyota-tundra-2.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 5,
+        "marca": "Toyota",
+        "modelo": "4Runner",
+        "anio": 2005,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "SUV",
+        "color": "Gris",
+        "imagen": "assets/img/toyota-4runner-1.jpeg",
+        "imagenes": [
+            "assets/img/toyota-4runner-1.jpeg",
+            "assets/img/toyota-4runner-2.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 6,
+        "marca": "Toyota",
+        "modelo": "RAV4",
+        "anio": 2003,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "SUV",
+        "color": "Blanco",
+        "imagen": "assets/img/toyota-rav4-1.jpeg",
+        "imagenes": [
+            "assets/img/toyota-rav4-1.jpeg",
+            "assets/img/toyota-rav4-2.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 7,
+        "marca": "Toyota",
+        "modelo": "Land Cruiser Prado",
+        "anio": 2005,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "SUV",
+        "color": "Vino",
+        "imagen": "assets/img/toyota-land-cruiser-prado.jpeg",
+        "imagenes": [
+            "assets/img/toyota-land-cruiser-prado.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 8,
+        "marca": "Toyota",
+        "modelo": "Yaris Sedán",
+        "anio": 2008,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "Sedán",
+        "color": "Blanco",
+        "imagen": "assets/img/toyota-yaris-sedan-1.jpeg",
+        "imagenes": [
+            "assets/img/toyota-yaris-sedan-1.jpeg",
+            "assets/img/toyota-yaris-sedan-2.jpeg",
+            "assets/img/toyota-yaris-sedan-3.jpeg",
+            "assets/img/toyota-yaris-sedan-4.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 9,
+        "marca": "Toyota",
+        "modelo": "Yaris Hatchback",
+        "anio": 2012,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "Hatchback",
+        "color": "Azul grisáceo",
+        "imagen": "assets/img/toyota-yaris-hatchback-1.jpeg",
+        "imagenes": [
+            "assets/img/toyota-yaris-hatchback-1.jpeg",
+            "assets/img/toyota-yaris-hatchback-2.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 10,
+        "marca": "Toyota",
+        "modelo": "Corolla S",
+        "anio": 2015,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "Sedán",
+        "color": "Azul grisáceo",
+        "imagen": "assets/img/toyota-corolla-blue-1.jpeg",
+        "imagenes": [
+            "assets/img/toyota-corolla-blue-1.jpeg",
+            "assets/img/toyota-corolla-blue-2.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 11,
+        "marca": "Toyota",
+        "modelo": "Corolla",
+        "anio": 2010,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "Sedán",
+        "color": "Grafito",
+        "imagen": "assets/img/toyota-corolla-gray-1.jpeg",
+        "imagenes": [
+            "assets/img/toyota-corolla-gray-1.jpeg",
+            "assets/img/toyota-corolla-gray-2.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 12,
+        "marca": "Hyundai",
+        "modelo": "Tucson",
+        "anio": 2017,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "SUV",
+        "color": "Blanco",
+        "imagen": "assets/img/hyundai-tucson-white.jpeg",
+        "imagenes": [
+            "assets/img/hyundai-tucson-white.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 13,
+        "marca": "Hyundai",
+        "modelo": "Tucson",
+        "anio": 2017,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "SUV",
+        "color": "Plata",
+        "imagen": "assets/img/hyundai-tucson-silver-1.jpeg",
+        "imagenes": [
+            "assets/img/hyundai-tucson-silver-1.jpeg",
+            "assets/img/hyundai-tucson-silver-2.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 14,
+        "marca": "Hyundai",
+        "modelo": "ix35",
+        "anio": 2012,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "SUV",
+        "color": "Rojo",
+        "imagen": "assets/img/hyundai-ix35-red.jpeg",
+        "imagenes": [
+            "assets/img/hyundai-ix35-red.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 15,
+        "marca": "Hyundai",
+        "modelo": "Elantra",
+        "anio": 2013,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "Sedán",
+        "color": "Plata",
+        "imagen": "assets/img/hyundai-elantra-1.jpeg",
+        "imagenes": [
+            "assets/img/hyundai-elantra-1.jpeg",
+            "assets/img/hyundai-elantra-2.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 16,
+        "marca": "Hyundai",
+        "modelo": "Elantra",
+        "anio": 2017,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "Sedán",
+        "color": "Plata",
+        "imagen": "assets/img/hyundai-elantra-3.jpeg",
+        "imagenes": [
+            "assets/img/hyundai-elantra-3.jpeg",
+            "assets/img/hyundai-elantra-4.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 17,
+        "marca": "Honda",
+        "modelo": "Odyssey",
+        "anio": 2012,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "Minivan",
+        "color": "Blanco",
+        "imagen": "assets/img/honda-odyssey.jpeg",
+        "imagenes": [
+            "assets/img/honda-odyssey.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 18,
+        "marca": "Honda",
+        "modelo": "CR-V",
+        "anio": 1999,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "SUV",
+        "color": "Verde",
+        "imagen": "assets/img/honda-crv.jpeg",
+        "imagenes": [
+            "assets/img/honda-crv.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 19,
+        "marca": "Honda",
+        "modelo": "Civic",
+        "anio": 2004,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "Hatchback",
+        "color": "Celeste",
+        "imagen": "assets/img/honda-civic.jpeg",
+        "imagenes": [
+            "assets/img/honda-civic.jpeg"
+        ],
+        "destacado": false
+    },
+    {
+        "id": 20,
+        "marca": "Nissan",
+        "modelo": "Tiida",
+        "anio": 2010,
+        "precio": "Consultar",
+        "transmision": "Consultar",
+        "combustible": "Consultar",
+        "tipo": "Sedán",
+        "color": "Plata",
+        "imagen": "assets/img/nissan-tiida-1.jpeg",
+        "imagenes": [
+            "assets/img/nissan-tiida-1.jpeg",
+            "assets/img/nissan-tiida-2.jpeg"
+        ],
+        "destacado": false
+    }
+]
